@@ -2,6 +2,6 @@
 
 - 整体状态：success
 - 脚本结果：success
-- 执行时间：2026-12-13 12:01:58 UTC
-- 触发方式：workflow_dispatch
-- Run 链接：https://github.com/jiugonger/linuxdo-checkin/actions/runs/49106201510
+- 执行时间：2026-12-14 03:06:07 UTC
+- 触发方式：schedule
+- Run 链接：https://github.com/jiugonger/linuxdo-checkin/actions/runs/49202160926
